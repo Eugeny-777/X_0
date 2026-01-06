@@ -173,5 +173,5 @@ while count_empty(pole, cnt_cell) > 0 and flag: #цикл пока количе�
     #print(f'{cur_gamer}')
     i+=1
 if status == -1:
-    print(f'На {i - 1} ходу зафиксирована НИЧЬЯ')
+    print(f'На {i} ходу зафиксирована НИЧЬЯ')
     print_curr_state(pole, cnt_cell, 'Финальное состояние:')
